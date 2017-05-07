@@ -17,7 +17,7 @@
 
 ## ダイナミックバッチング
 
-* 画面描画で何回Draw callが呼び出されているかは、GameのウィンドウのStatsを有効すると表示される情報のBatches, Saved by batchingで調べることができる
+  * 画面描画で何回Draw callが呼び出されているかは、GameのウィンドウのStatsを有効すると表示される情報のBatches, Saved by batchingで調べることができる
 
   * Edit > Project Settings > Dynamic Batching が有効になっていてもスプライトの描画がバッチ化されてない
   * まとめたい `GameObject` の `SpriteRenderer` の `sortingLayerName` を指定するとバッチ化された
