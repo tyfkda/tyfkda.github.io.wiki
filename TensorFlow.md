@@ -19,6 +19,12 @@ The TensorFlow library wasn't compiled to use SSE4.1 instructions, but these are
 
 [Python: Keras/TensorFlow の学習を CPU の拡張命令で高速化する (Mac OS X) - CUBE SUGAR CONTAINER](http://blog.amedama.jp/entry/2017/03/08/223308)
 
+他にAVX2とFMAも有効に
+
+```
+$ bazel build -c opt --copt=-mavx --copt=-msse4.1 --copt=-msse4.2 --copt=-mavx2 --copt=-mfma //tensorflow/tools/pip_package:build_pip_package
+```
+
 
 ### 動かすには
 
