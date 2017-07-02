@@ -11,7 +11,8 @@ std::size_t array_length(const TYPE (&array)[SIZE]) {
 ```
 
 ### for
-```
+
+```cpp
   #include <vector>
   #include <iostream>
   using namespace std;
@@ -25,7 +26,8 @@ std::size_t array_length(const TYPE (&array)[SIZE]) {
 ```
 
 ### lambda function
-```
+
+```cpp
   #include <algorithm>
   #include <iostream>
   #include <vector>
@@ -49,4 +51,5 @@ std::size_t array_length(const TYPE (&array)[SIZE]) {
     print_if([](int x) { return x % 3 == 0; }, v);
   }
 ```
+
 .
