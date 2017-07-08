@@ -1,4 +1,4 @@
-### SRCNN
+### SRCNN: Super-Resolution Convolutional Neural Networks
 
   * [Image Super-Resolution Using Deep Convolutional Networks](http://mmlab.ie.cuhk.edu.hk/projects/SRCNN.html)
     * [[1501.00092] Image Super-Resolution Using Deep Convolutional Networks](https://arxiv.org/abs/1501.00092)
@@ -10,7 +10,7 @@
   * [deeplearning(chainer)で超解像やってみた - mikemoke blog](http://mikemoke.hatenablog.com/entry/2015/06/28/173501)
 
 
-### FSRCNN
+### FSRCNN: Fast Super-Resolution Convolutional Neural Networks
 
   * [Accelerating the Super-Resolution
 Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2016_accelerating.pdf)
