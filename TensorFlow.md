@@ -38,7 +38,7 @@ $ source ~/tensorflow/bin/activate
 終了
 
 ```
-deactivate
+$ deactivate
 ```
 
 .
