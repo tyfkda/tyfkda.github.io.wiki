@@ -4,6 +4,14 @@
     * [[1501.00092] Image Super-Resolution Using Deep Convolutional Networks](https://arxiv.org/abs/1501.00092)
     * pdf: <https://arxiv.org/pdf/1501.00092.pdf>
   * [Image Super-Resolution Using Deep Convolutional Networks · Issue #218 · arXivTimes/arXivTimes](https://github.com/arXivTimes/arXivTimes/issues/218)
+  * [tegg89/SRCNN-Tensorflow: Image Super-Resolution Using Deep Convolutional Networks in Tensorflow https://arxiv.org/abs/1501.00092v3](https://github.com/tegg89/SRCNN-Tensorflow)
   * [Convolutional Neural Network(CNN)による超解像](https://www.slideshare.net/ReiTakami/convolutional-neural-networkcnn)
   * [二次元画像を拡大したいと思ったことはありませんか？ - デー](http://ultraist.hatenablog.com/entry/2015/05/17/183436)
   * [deeplearning(chainer)で超解像やってみた - mikemoke blog](http://mikemoke.hatenablog.com/entry/2015/06/28/173501)
+
+
+### FSRCNN
+
+  * [Accelerating the Super-Resolution
+Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2016_accelerating.pdf)
+  * [drakelevy/FSRCNN-TensorFlow: An implementation of the Fast Super-Resolution Convolutional Neural Network in TensorFlow](https://github.com/drakelevy/FSRCNN-TensorFlow)
