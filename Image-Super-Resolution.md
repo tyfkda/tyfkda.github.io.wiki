@@ -15,3 +15,4 @@
   * [Accelerating the Super-Resolution
 Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2016_accelerating.pdf)
   * [drakelevy/FSRCNN-TensorFlow: An implementation of the Fast Super-Resolution Convolutional Neural Network in TensorFlow](https://github.com/drakelevy/FSRCNN-TensorFlow)
+  * [An Example of a Convolutional Neural Network for Image Super-Resolution—Tutorial \| Intel® Software](https://software.intel.com/en-us/articles/an-example-of-a-convolutional-neural-network-for-image-super-resolution-tutorial)
