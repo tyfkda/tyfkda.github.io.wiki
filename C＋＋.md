@@ -13,7 +13,7 @@
 
 ```cpp
 template <typename TYPE, std::size_t SIZE>
-std::size_t array_length(const TYPE (&array)[SIZE]) {
+constexpr std::size_t array_size(const TYPE (&array)[SIZE]) {
     return SIZE;
 }
 ```
