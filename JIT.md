@@ -9,5 +9,9 @@ Just In Time Compiler
   * [Hello, JIT World: The Joy of Simple JITs](http://blog.reverberate.org/2012/12/hello-jit-world-joy-of-simple-jits.html) DynASMを使って
   * [asmjit/asmjit: Complete x86/x64 JIT and Remote Assembler for C++](https://github.com/asmjit/asmjit) POSTDの記事のパート2で使われているもの
 
+#### LLVM
+
+  * [LLVM Tutorial: Table of Contents — LLVM 7 documentation](http://llvm.org/docs/tutorial/)
+    * Building a JIT in LLVMという章がある
 
 .
