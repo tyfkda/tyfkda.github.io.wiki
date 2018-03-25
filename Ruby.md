@@ -32,13 +32,22 @@ IssueはRedmine: <https://bugs.ruby-lang.org/issues/>
 
 ### 手順
 
-[How to compile and install](https://github.com/ruby/ruby#how-to-compile-and-install)
+[rubyhackchallenge/2_mri_structure.md at master · ko1/rubyhackchallenge](https://github.com/ko1/rubyhackchallenge/blob/master/JA/2_mri_structure.md)
 
 ```sh
+$ mkdir workdir
+$ mkdir build
+$ mkdir install
+$ (clone source code to ruby director)
+$ cd ruby
 $ autoconf
-$ ./configure --prefix=$HOME/.rbenv/versions/trunk  # インストール先をrbenvの管理下に指定
-$ make -j4
+$ cd ../build
+$ ./configure --prefix=$PWD/../install  # インストール先を指定
+$ make -j
 ```
+
+（または本家の[How to compile and install](https://github.com/ruby/ruby#how-to-compile-and-install)を参考にする）
+
 
 ### ビルドしたRubyを使用する
 
