@@ -20,6 +20,12 @@ $ source ~/.profile  # リロード
 
 ## Rubyをソースからコンパイル
 
+### リポジトリ
+
+<https://github.com/ruby/ruby>
+
+IssueはRedmine: <https://bugs.ruby-lang.org/issues/>
+
 ### 必要なツール、ライブラリ等
 
   * autoconf, bison, flex, libffi
