@@ -42,7 +42,7 @@ $ (clone source code to ruby director)
 $ cd ruby
 $ autoconf
 $ cd ../build
-$ ./configure --prefix=$PWD/../install  # インストール先を指定
+$ ../ruby/configure --prefix=$PWD/../install --enable-shared  # インストール先を指定
 $ make -j
 ```
 
