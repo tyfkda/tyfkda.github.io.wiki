@@ -42,7 +42,7 @@ $ (clone source code to ruby director)
 $ cd ruby
 $ autoconf
 $ cd ../build
-$ ../ruby/configure --prefix=$PWD/../install --enable-shared  # インストール先を指定
+$ ../ruby/configure --prefix=$PWD/../install  # インストール先を指定  # --enable-shared を指定すると、ext/ripperのビルドに失敗する
 $ make -j
 $ # インストール
 $ make install-nodoc
