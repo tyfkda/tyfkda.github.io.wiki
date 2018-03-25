@@ -44,6 +44,8 @@ $ autoconf
 $ cd ../build
 $ ../ruby/configure --prefix=$PWD/../install --enable-shared  # インストール先を指定
 $ make -j
+$ # インストール
+$ make install-nodoc
 ```
 
 （または本家の[How to compile and install](https://github.com/ruby/ruby#how-to-compile-and-install)を参考にする）
