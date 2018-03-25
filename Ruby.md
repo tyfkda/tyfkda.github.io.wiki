@@ -28,7 +28,7 @@ IssueはRedmine: <https://bugs.ruby-lang.org/issues/>
 
 ### 必要なツール、ライブラリ等
 
-  * autoconf, bison, flex, libffi
+  * gcc, autoconf, bison, libffi-dev libreadline-dev
 
 ### 手順
 
