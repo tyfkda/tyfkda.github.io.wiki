@@ -1,0 +1,43 @@
+## rbenv
+バージョン管理切替
+
+### インストール
+gitから取ってくる：
+
+```sh
+$ git clone git://github.com/sstephenson/rbenv.git ~/.rbenv
+$ mkdir -p ~/.rbenv/plugins
+$ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+```
+
+### パスを通す
+
+```sh
+$ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.profile
+$ echo 'eval "$(rbenv init -)"' >> ~/.profile
+$ source ~/.profile  # リロード
+```
+
+## Rubyをソースからコンパイル
+
+### 必要なツール、ライブラリ等
+
+  * autoconf, bison, flex, libffi
+
+### 手順
+
+[How to compile and install](https://github.com/ruby/ruby#how-to-compile-and-install)
+
+```sh
+$ autoconf
+$ ./configure --prefix=$HOME/.rbenv/versions/trunk  # インストール先をrbenvの管理下に指定
+$ make -j4
+```
+
+### ビルドしたRubyを使用する
+
+```sh
+$ rbenv global trunk
+```
+
+.
