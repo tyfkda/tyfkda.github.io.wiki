@@ -20,3 +20,13 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
 ### SRGAN
 
   * [[1609.04802] Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network](https://arxiv.org/abs/1609.04802)
+
+### RAISR
+
+  * [Research Blog: Enhance! RAISR Sharp Images with Machine Learning](https://research.googleblog.com/2016/11/enhance-raisr-sharp-images-with-machine.html)
+
+### Pixel Recursive Super Resolution
+
+  * [Pixel Recursive Super Resolution](https://research.google.com/pubs/pub45953.html)
+  * [グーグルの人工知能、今度は「モザイク画像の被写体を特定」する｜WIRED.jp](https://wired.jp/2017/02/10/google-ai-pictures-blur/)
+  * [Google Brain super-resolution image tech makes “zoom, enhance!” real \| Ars Technica](https://arstechnica.com/information-technology/2017/02/google-brain-super-resolution-zoom-enhance/)
