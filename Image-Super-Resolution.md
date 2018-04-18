@@ -20,6 +20,7 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
 ### SRGAN
 
   * [[1609.04802] Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network](https://arxiv.org/abs/1609.04802)
+  * [Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network · Issue #198 · arXivTimes/arXivTimes](https://github.com/arXivTimes/arXivTimes/issues/198)
 
 ### RAISR
 
