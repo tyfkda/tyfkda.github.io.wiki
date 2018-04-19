@@ -21,6 +21,7 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
 
   * [[1609.04802] Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network](https://arxiv.org/abs/1609.04802)
   * [Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network · Issue #198 · arXivTimes/arXivTimes](https://github.com/arXivTimes/arXivTimes/issues/198)
+  * [Twitter社が発表した超解像ネットワークをchainerで再実装 - 人工言語処理入門](http://hi-king.hatenablog.com/entry/2016/12/18/094146)
 
 ### RAISR
 
