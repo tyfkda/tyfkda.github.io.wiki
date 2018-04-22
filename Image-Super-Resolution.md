@@ -23,6 +23,7 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   2. 一旦Feature数を減らす
   3. 最後にDeconvolution layerで画像のサイズを上げる
   4. フィルタサイズを減らして、レイヤー数を増やす
+  5. 拡大率を変えたい場合、Deconvolution layerの構成を変えてFine tuningをすればよい
 
 
 ### SRGAN
