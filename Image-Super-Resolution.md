@@ -41,3 +41,8 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   * [Pixel Recursive Super Resolution](https://research.google.com/pubs/pub45953.html)
   * [グーグルの人工知能、今度は「モザイク画像の被写体を特定」する｜WIRED.jp](https://wired.jp/2017/02/10/google-ai-pictures-blur/)
   * [Google Brain super-resolution image tech makes “zoom, enhance!” real \| Ars Technica](https://arstechnica.com/information-technology/2017/02/google-brain-super-resolution-zoom-enhance/)
+
+
+### 他
+
+  * [Deconvolutionの代わりにPixel Shufflerを使う – ご注文は機械学習ですか？](http://musyoku.github.io/2017/03/18/Deconvolution%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%ABPixel-Shuffler%E3%82%92%E4%BD%BF%E3%81%86/)
