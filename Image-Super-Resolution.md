@@ -19,10 +19,10 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   * [drakelevy/FSRCNN-TensorFlow: An implementation of the Fast Super-Resolution Convolutional Neural Network in TensorFlow](https://github.com/drakelevy/FSRCNN-TensorFlow)
   * [An Example of a Convolutional Neural Network for Image Super-Resolution—Tutorial \| Intel® Software](https://software.intel.com/en-us/articles/an-example-of-a-convolutional-neural-network-for-image-super-resolution-tutorial)
 
-* 入力の低解像度画像を、Bicubicで高解像度のサイズに拡大しない
-* 一旦Feature数を減らす
-* 最後にDeconvolution layerで画像のサイズを上げる
-* フィルタサイズを減らして、レイヤー数を増やす
+  1. 入力の低解像度画像を、Bicubicで高解像度のサイズに拡大しない
+  2. 一旦Feature数を減らす
+  3. 最後にDeconvolution layerで画像のサイズを上げる
+  4. フィルタサイズを減らして、レイヤー数を増やす
 
 
 ### SRGAN
