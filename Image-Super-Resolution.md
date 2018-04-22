@@ -10,12 +10,19 @@
   * [deeplearning(chainer)で超解像やってみた - mikemoke blog](http://mikemoke.hatenablog.com/entry/2015/06/28/173501)
 
 
-### FSRCNN: Fast Super-Resolution Convolutional Neural Networks
+#### FSRCNN: Fast Super-Resolution Convolutional Neural Networks
+
+SRCNNの続編
 
   * [Accelerating the Super-Resolution
 Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2016_accelerating.pdf)
   * [drakelevy/FSRCNN-TensorFlow: An implementation of the Fast Super-Resolution Convolutional Neural Network in TensorFlow](https://github.com/drakelevy/FSRCNN-TensorFlow)
   * [An Example of a Convolutional Neural Network for Image Super-Resolution—Tutorial \| Intel® Software](https://software.intel.com/en-us/articles/an-example-of-a-convolutional-neural-network-for-image-super-resolution-tutorial)
+
+  * 入力の低解像度画像を、Bicubicで高解像度のサイズに拡大しない
+  * 一旦Feature数を減らす
+  * 最後にDeconvolution layerで画像のサイズを上げる
+
 
 ### SRGAN
 
