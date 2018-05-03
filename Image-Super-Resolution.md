@@ -9,6 +9,8 @@
   * [二次元画像を拡大したいと思ったことはありませんか？ - デー](http://ultraist.hatenablog.com/entry/2015/05/17/183436)
   * [deeplearning(chainer)で超解像やってみた - mikemoke blog](http://mikemoke.hatenablog.com/entry/2015/06/28/173501)
 
+  * トレーニング時：高解像度（元画像）に対して、低解像度にした画像を作成し、それをBicubic補間で元の画像と同じサイズに引き伸ばしたものを入力とし、学習させる
+
 
 #### FSRCNN: Fast Super-Resolution Convolutional Neural Networks
 
