@@ -34,6 +34,13 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   * [Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network · Issue #198 · arXivTimes/arXivTimes](https://github.com/arXivTimes/arXivTimes/issues/198)
   * [Twitter社が発表した超解像ネットワークをchainerで再実装 - 人工言語処理入門](http://hi-king.hatenablog.com/entry/2016/12/18/094146)
 
+  * 高解像度化した画像と元々の画像とを見分ける敵対的ネットワークで学習させる
+  * 損失関数を、ピクセルの平均二乗誤差ではなく、コンテントロス(VGG19の二乗誤差)＋敵対ロス（-log）にする
+  * 解像度を上げるのに、Conv2dTransposeじゃなくSub-pixel convolution layersを使う
+    * [[1609.05158] Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network](https://arxiv.org/abs/1609.05158)
+    * [tetrachrome/subpixel: subpixel: A subpixel convnet for super resolution with Tensorflow](https://github.com/tetrachrome/subpixel)
+
+
 ### RAISR
 
   * [Research Blog: Enhance! RAISR Sharp Images with Machine Learning](https://research.googleblog.com/2016/11/enhance-raisr-sharp-images-with-machine.html)
