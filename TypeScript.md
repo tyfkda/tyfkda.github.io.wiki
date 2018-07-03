@@ -1,5 +1,7 @@
 ## Type declarations
 
+ref. [Basic Types · TypeScript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
 ### Array
 
 ```ts
