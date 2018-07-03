@@ -1,0 +1,24 @@
+## Type declarations
+
+### Array
+
+```ts
+const a: Array<number> = [1, 2, 3]
+const b: number[] = [4, 5, 6]
+```
+
+### Function
+
+```ts
+const f: (arg: number) => boolean
+  = (arg) => { return arg !== 0 }
+```
+
+### Object, arbitrary keys, specified value type
+
+```ts
+const x: {[key: string]: number}
+  = {y: 123}
+```
+
+.
