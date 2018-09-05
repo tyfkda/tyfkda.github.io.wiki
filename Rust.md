@@ -2,7 +2,7 @@
 
 ### Source
 
-```rs
+```rust
 #![feature(lang_items)]
 #![feature(start)]
 #![no_std]
