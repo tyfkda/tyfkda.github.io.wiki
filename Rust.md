@@ -46,4 +46,10 @@ int main() {
 }
 ```
 
-//
+### Size
+
+```sh
+$ ls -l main libadd.a
+-rw-r--r--  1 admin  staff  373224  9  6 08:36 libadd.a
+-rwxr-xr-x  1 admin  staff    9744  9  6 08:45 main
+```
