@@ -23,4 +23,16 @@ const x: {[key: string]: number}
   = {y: 123}
 ```
 
+### Module
+
+```ts
+declare module 'foo_module' {
+  interface Bar {
+    ...
+  }
+
+  declare const bar: Bar
+}
+```
+
 .
