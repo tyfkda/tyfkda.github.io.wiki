@@ -2,6 +2,12 @@
 
 ref. [Basic Types · TypeScript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
+### Load declaration file
+
+```ts
+///<reference path="./decl/foo.d.ts" />
+```
+
 ### Array
 
 ```ts
