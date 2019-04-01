@@ -8,5 +8,6 @@
   * [An Introduction to Ray Tracing](http://www.realtimerendering.com/raytracing/An-Introduction-to-Ray-Tracing-The-Morgan-Kaufmann-Series-in-Computer-Graphics-.pdf)  ([Real-Time Rendering](http://www.realtimerendering.com/blog/an-introduction-to-ray-tracing-is-now-free-for-download/))
   * [Physically Based Rendering: From Theory to Implementation](http://www.pbr-book.org/)  ([Author's blog](https://pharr.org/matt/blog/2018/10/15/pbr-online.html))
   * [Ray Tracing in a weekend](https://drive.google.com/drive/u/0/folders/14yayBb9XiL16lmuhbYhhvea8mKUUK77W)  ([Real-Time Rendering](http://www.realtimerendering.com/blog/ray-tracing-monday/))
+  * [Ray Tracing Gems \| SpringerLink](https://link.springer.com/book/10.1007/978-1-4842-4427-2)
 
 //
