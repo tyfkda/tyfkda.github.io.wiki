@@ -1,7 +1,7 @@
-### Artificial Intelligence
+### Machine Learning
 
   * [Deep Learning](https://www.deeplearningbook.org/)/Ian Goodfellow and Yoshua Bengio and Aaron Courville
-
+  * [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html), Richard S. Sutton and Andrew G. Barto
 
 ### CG
 
