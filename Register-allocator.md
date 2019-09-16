@@ -36,7 +36,7 @@ SpillAtInterval(i)
   if endpoint[spill] > endpoint[i] then
     register[i] <- register[spill]
     location[spill] <- new stack location
-    remove j from active
+    remove spill from active
     add i to active, sorted by increasing end point
   else
     location[i] <- new stack location
