@@ -13,7 +13,7 @@ Compiler optimization
   * O(n)
   * live intervals
 
-```
+```rb
 LinearScanRegisterAllocation
   active <- {}
   foreach live interval i, in order of increasing start point
