@@ -45,6 +45,7 @@ SpillAtInterval(i)
 
   * [Linear Scan Register Allocation for the Java HotSpot™ Client Compiler](http://www.christianwimmer.at/Publications/Wimmer04a/Wimmer04a.pdf), Christian Wimmer  
   * [Linear Scan Register Allocation on SSA Form](http://www.christianwimmer.at/Publications/Wimmer10a/Wimmer10a.pdf), Christian Wimmer, Michael Franz
+  * [Improvements to Linear Scan register allocation](https://llvm.org/ProjectsWithLLVM/2004-Fall-CS426-LS.pdf)
 
 
 ### Second Chance Binpacking
