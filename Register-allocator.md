@@ -26,7 +26,7 @@ LinearScanRegisterAllocation
 
 ExpireOldIntervals(i)
   foreach interval j in active, in order of increasing end point
-    if endpoint[j] > startpoint[i] then  # 論文では >= となっているが、> が正しい気がする。
+    if endpoint[j] >= startpoint[i] then  # > が正しい気がする。
       return
     remove j from active
     add register[j] to pool of free registers
