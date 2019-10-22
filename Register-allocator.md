@@ -9,7 +9,7 @@ Compiler optimization
 
 ### Linear Scan
 
-  * [Linear Scan Register Allocation](https://www2.seas.gwu.edu/~hchoi/teaching/cs160d/linearscan.pdf), MASSIMILIANO POLETTO
+  * [Linear Scan Register Allocation](https://www2.seas.gwu.edu/~hchoi/teaching/cs160d/linearscan.pdf), MASSIMILIANO POLETTO and VIVEK SARKAR
   * O(n)
   * live intervals
 
