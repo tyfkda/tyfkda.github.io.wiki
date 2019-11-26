@@ -12,6 +12,9 @@ Just In Time Compiler
 #### PyPy, RPython
 
   * [PyPy Status Blog: Comparing Partial Evaluation and Tracing, Part 1](https://morepypy.blogspot.com/2012/01/comparing-partial-evaluation-and.html) / 日本語訳 [PyPy Status Blog JA: 部分評価とトレーシングの比較 Part 1](http://morepypy-ja.blogspot.com/2012/01/part-1.html)
+    * Part 2: [PyPy Status Blog: A Simple Tracer for the Flow Graph Language](https://morepypy.blogspot.com/2012/01/simple-tracer-for-flow-graph-language.html) / 日本語訳 [PyPy Status Blog JA: FlowGraph 言語のための単純なトレーサ](http://morepypy-ja.blogspot.com/2012/02/flowgraph.html)
+    * Part 3: [PyPy Status Blog: Optimizing Traces of the Flow Graph Language](https://morepypy.blogspot.com/2012/02/optimizing-traces-of-flow-graph.html) / 日本語訳 [PyPy Status Blog JA: FlowGraph 言語のトレースの最適化](http://morepypy-ja.blogspot.com/2012/02/flowgraph_09.html)
+    * Part 4: [PyPy Status Blog: A Larger Example for the Flow Graph Language](https://morepypy.blogspot.com/2012/02/larger-example-for-flow-graph-language.html) / 日本語訳 [PyPy Status Blog JA: より大きなフローグラフ言語の例](http://morepypy-ja.blogspot.com/2012/02/blog-post.html)
   * [Laurence Tratt: The Impact of Meta-Tracing on VM Design and Implementation](https://tratt.net/laurie/research/pubs/html/bolz_tratt__the_impact_of_metatracing_on_vm_design_and_implementation/)
   * [RPythonについて軽く \| κeenのHappy Hacκing Blog](https://keens.github.io/blog/2017/12/12/rpythonnitsuitekaruku/)
 
