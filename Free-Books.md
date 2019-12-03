@@ -14,9 +14,10 @@
 ### Compilers
 
   * [Crafting Interpreters](https://www.craftinginterpreters.com/), [Bob Nystrom](https://twitter.com/munificentbob)
-    * Lox という独自言語を、構文木インタプリタ形式をJavaで(jlox)と、バイトコードバーチャルマシン形式をC(clox)で作成
-    * LexやYaccは使わない
+    * Lox という独自言語を、構文木インタプリタ形式をJavaで(jlox)と、バイトコードバーチャルマシン形式をC(clox)の二通りで作成
+    * LexやYaccは使わない（再帰下降法）
     * リポジトリ： <https://github.com/munificent/craftinginterpreters>
-    * Lox言語：動的型付け、GC、クラス
+    * Lox言語：動的型付け、GC、クロージャ
+      * クラス：クラスベース（not プロトタイプベース）、単一継承、
 
 //
