@@ -19,6 +19,6 @@
     * リポジトリ： <https://github.com/munificent/craftinginterpreters>
     * Lox言語：動的型付け、GC、クロージャ
       * クラス：クラスベース（not プロトタイプベース）、単一継承
-    * ビジターパターン：クラスごとじゃなく機能ごとに分割した際に、クラスごとに訪問させてディスパッチ、見事。
+    * [ビジターパターン](https://www.craftinginterpreters.com/representing-code.html#the-visitor-pattern)：クラスごとじゃなく機能ごとに分割した際に、クラスごとに訪問させてディスパッチ、見事。
 
 //
