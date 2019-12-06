@@ -19,6 +19,7 @@
     * リポジトリ： <https://github.com/munificent/craftinginterpreters>
     * Lox言語：動的型付け、GC、クロージャ
       * クラス：クラスベース（not プロトタイプベース）、単一継承
-    * [ビジターパターン](https://www.craftinginterpreters.com/representing-code.html#the-visitor-pattern)：クラスごとじゃなく機能ごとに分割した際に、クラスごとに訪問させてディスパッチ、見事。
+    * ASTのノードを現すクラスはフィールドだけ持ちメソッドを持たない形で、コードにより生成。
+    * [ビジターパターン](https://www.craftinginterpreters.com/representing-code.html#the-visitor-pattern)：クラスに機能のメソッドを実装するんじゃなく、機能ごとにクラスに対する処理を記述し、クラスにメソッドごとに訪問させてディスパッチ、見事。
 
 //
