@@ -24,6 +24,7 @@
     * VM: スタックベース
     * パーサのCバージョン：再帰下降法ではなく、Vaughan Pratt’s “top-down operator precedence parsing” というのを使っている
       * 説明：[Pratt Parsers: Expression Parsing Made Easy – journal.stuffwithstuff.com](http://journal.stuffwithstuff.com/2011/03/19/pratt-parsers-expression-parsing-made-easy/)
+      * トークンの種類ごとに前置と中置の場合の処理と、演算子の優先をテーブル参照で処理する
       * １パスで構文木を作らずに、バイトコードを逐次に出力する
 
 //
