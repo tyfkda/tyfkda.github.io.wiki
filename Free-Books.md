@@ -22,5 +22,8 @@
     * ASTのノードを現すクラスはフィールドだけ持ちメソッドを持たない形で、コードにより生成。
     * [ビジターパターン](https://www.craftinginterpreters.com/representing-code.html#the-visitor-pattern)：クラスに機能のメソッドを実装するんじゃなく、機能ごとにクラスに対する処理を記述し、クラスにメソッドごとに訪問させてディスパッチ、見事。
     * VM: スタックベース
+    * パーサのCバージョン：再帰下降法ではなく、Vaughan Pratt’s “top-down operator precedence parsing” というのを使っている
+      * 説明：[Pratt Parsers: Expression Parsing Made Easy – journal.stuffwithstuff.com](http://journal.stuffwithstuff.com/2011/03/19/pratt-parsers-expression-parsing-made-easy/)
+      * １パスで、バイトコードも同時に出力する
 
 //
