@@ -28,13 +28,8 @@
         [How Desmos uses Pratt Parsers - Desmos Engineering](https://engineering.desmos.com/articles/pratt-parser/)
     * １パスで構文木を作らずに、バイトコードを逐次に出力する
     * ハッシュテーブル：オープンアドレス、linear probing、ハッシュ関数：[FNV-1a](http://www.isthe.com/chongo/tech/comp/fnv/)
-    * クロージャの実装：[Upvalue](https://www.craftinginterpreters.com/closures.html#upvalue-objects)
+    * クロージャの実装：[Upvalues](https://www.craftinginterpreters.com/closures.html#upvalues)
       * [Lua Closure Walkthough \| project log](https://jbush001.github.io/2017/01/12/lua-closure-walkthrough.html)
       * [Closures in Lua](https://pdfs.semanticscholar.org/73a2/e3c03f799956aa5a3188e4eb35c90977a471.pdf)
-
-
-#### Garbage Collection
-
-  * [The Garbage Collection Handbook](http://gchandbook.org/)
 
 //
