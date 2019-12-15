@@ -23,9 +23,13 @@
     * [ビジターパターン](https://www.craftinginterpreters.com/representing-code.html#the-visitor-pattern)：クラスに機能のメソッドを実装するんじゃなく、機能ごとにクラスに対する処理を記述し、クラスにメソッドごとに訪問させてディスパッチ、見事。
     * VM: スタックベース
     * パーサのCバージョン：再帰下降法ではなく、Vaughan Pratt’s “top-down operator precedence parsing” というのを使っている
-      * 説明：[Pratt Parsers: Expression Parsing Made Easy – journal.stuffwithstuff.com](http://journal.stuffwithstuff.com/2011/03/19/pratt-parsers-expression-parsing-made-easy/)
       * トークンの種類ごとに前置と中置の場合の処理と、演算子の優先をテーブル参照で処理する
-      * １パスで構文木を作らずに、バイトコードを逐次に出力する
-      * ハッシュテーブル：オープンアドレス、linear probing、ハッシュ関数：[FNV-1a](http://www.isthe.com/chongo/tech/comp/fnv/)
+      * 説明：[Pratt Parsers: Expression Parsing Made Easy – journal.stuffwithstuff.com](http://journal.stuffwithstuff.com/2011/03/19/pratt-parsers-expression-parsing-made-easy/),
+        [How Desmos uses Pratt Parsers - Desmos Engineering](https://engineering.desmos.com/articles/pratt-parser/)
+    * １パスで構文木を作らずに、バイトコードを逐次に出力する
+    * ハッシュテーブル：オープンアドレス、linear probing、ハッシュ関数：[FNV-1a](http://www.isthe.com/chongo/tech/comp/fnv/)
+    * クロージャの実装：[Upvalue](https://www.craftinginterpreters.com/closures.html#upvalue-objects)
+      * [Lua Closure Walkthough \| project log](https://jbush001.github.io/2017/01/12/lua-closure-walkthrough.html)
+      * [Closures in Lua](https://pdfs.semanticscholar.org/73a2/e3c03f799956aa5a3188e4eb35c90977a471.pdf)
 
 //
