@@ -31,5 +31,6 @@
     * クロージャの実装：[Upvalues](https://www.craftinginterpreters.com/closures.html#upvalues)
       * [Lua Closure Walkthough \| project log](https://jbush001.github.io/2017/01/12/lua-closure-walkthrough.html)
       * [Closures in Lua](https://pdfs.semanticscholar.org/73a2/e3c03f799956aa5a3188e4eb35c90977a471.pdf)
+    * ガベージコレクション：マーク＆スイープ
 
 //
