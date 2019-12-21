@@ -33,4 +33,7 @@
       * [Closures in Lua](https://pdfs.semanticscholar.org/73a2/e3c03f799956aa5a3188e4eb35c90977a471.pdf)
     * ガベージコレクション：マーク＆スイープ
 
+    * [The Implementation of Lua 5.0](https://www.lua.org/doc/jucs05.pdf)
+    * [Closures in Lua](https://pdfs.semanticscholar.org/73a2/e3c03f799956aa5a3188e4eb35c90977a471.pdf)
+
 //
