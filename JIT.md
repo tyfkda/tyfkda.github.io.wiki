@@ -8,6 +8,7 @@ Just In Time Compiler
   * [DynASM](http://luajit.org/dynasm.html) LuaJIT用に作られているもの
   * [Hello, JIT World: The Joy of Simple JITs](http://blog.reverberate.org/2012/12/hello-jit-world-joy-of-simple-jits.html) DynASMを使って
   * [asmjit/asmjit: Complete x86/x64 JIT and Remote Assembler for C++](https://github.com/asmjit/asmjit) POSTDの記事のパート2で使われているもの
+  * [Nanojit - Archive of obsolete content \| MDN](https://developer.mozilla.org/en-US/docs/Archive/Mozilla/Nanojit)  SpiderMonkey(TraceMonkey), Tamarin
 
 #### PyPy, RPython
 
