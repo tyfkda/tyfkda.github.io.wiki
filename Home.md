@@ -9,20 +9,32 @@ Welcome to the tyfkda.github.io wiki!
 
 ### Environments, Frameworks
 
-[[Unity]], [[Docker]], [[Vagrant]], [[Ruby on Rails]], [[Mockito]]
+[[Unity]], [[Docker]], [[Vagrant]], [[Ruby on Rails]], [[AppEngine Java]], [[Mockito]]
+
 [[TensorFlow]], [[NumPyメモ]], [[Octave]]
+
 [[Raspberry Pi]], [[Japanino]], [[X68000]]
 
 ### Tools
 
 [[Xcode]], [[VSCode]]
 
+[[Blender]]
+
 ### Algorithms, mathematics
 
-[[強化学習]], [[Generative Adversarial Networks]], [[Image Super Resolution]], [[Position Based Dynamics]]
+[[強化学習]], [[Generative Adversarial Networks]], [[Image Super Resolution]]
+
+[[Computer Vision]], [[Position Based Dynamics]]
 
 ### Compilers
 
 [[JIT]], [[Register allocator]]
+
+[[はじめてのOSコードリーディング]]
+
+### Misc.
+
+[[Free Books]]
 
 .
