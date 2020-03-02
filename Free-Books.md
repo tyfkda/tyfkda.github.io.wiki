@@ -3,6 +3,7 @@
   * [Deep Learning](https://www.deeplearningbook.org/)/Ian Goodfellow and Yoshua Bengio and Aaron Courville
   * [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html), Richard S. Sutton and Andrew G. Barto
   * [Manning \| Real-World Natural Language Processing](https://www.manning.com/books/real-world-natural-language-processing)
+  * [Christopher Bishop at Microsoft Research](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
 
 ### CG
 
