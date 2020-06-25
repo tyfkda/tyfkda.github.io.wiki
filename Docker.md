@@ -35,13 +35,13 @@ $ docker ps
 #### コンテナ停止
 
 ```bash
-$ docker stop (イメージhash)
+$ docker stop (コンテナhash)
 ```
 
 #### コンテナ削除
 
 ```bash
-$ docker rm (イメージhash)
+$ docker rm (コンテナhash)
 ```
 
 
