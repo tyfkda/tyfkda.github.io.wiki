@@ -35,13 +35,19 @@ $ docker ps
 #### コンテナ停止
 
 ```bash
-$ docker stop (コンテナhash)
+$ docker stop (コンテナID)
 ```
 
 #### コンテナ削除
 
 ```bash
-$ docker rm (コンテナhash)
+$ docker rm (コンテナID)
+```
+
+#### 停止したコンテナからイメージを生成
+
+```bash
+$ docker commit （コンテナID） イメージ名
 ```
 
 
