@@ -31,4 +31,14 @@ $ vagrant provision
 
   * とりあえず `private_network` でIPアドレスを指定すれば当面動くっぽい
 
+#### ゲストOS側で起動したウェブサービスをホストOS上のブラウザから見れるようにする
+
+forwarded_port
+
+```
+  config.vm.network "forwarded_port", guest: 8000, host: 8000
+```
+
+とすると、ホストOSのブラウザで localhost:8000 にアクセスするとゲストOSの8000の内容が表示されるようになる。
+
 //
