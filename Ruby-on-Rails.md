@@ -1,3 +1,36 @@
+### Gemfileを使ったインストール
+
+新たに作成したディレクトリ（名前はアプリ名にしておく）で
+
+```sh
+$ bundle init
+```
+
+でGemfile を作成し、編集する
+
+```rb
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
+
+gem "rails"  #<= コメントを外す
+```
+
+`bundle install` でインストール。
+
+### Railsアプリ生成
+
+上記 `bundle install` したディレクトリで
+
+```sh
+$ bundle exec rails new .
+```
+
+  * Gemfile を上書きする確認のプロンプトが出るので、Yを入力する
+
+
 ### コントローラーのメソッドの命名ルール
 * index: 一覧 'GET /models'
 * show: 個別表示 '/models/:id'
