@@ -35,6 +35,8 @@ Welcome to the tyfkda.github.io wiki!
 
 ### Misc.
 
-[[Free Books]]
+[[Free Books]], [[セキュリティ]]
+
+
 
 .
