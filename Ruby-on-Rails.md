@@ -33,6 +33,7 @@ $ bundle exec rails new .
 
 ### コントローラーのメソッドの命名ルール
 
+  * コントローラ名は複数形（ `ArticlesController` ）
   * `index`: 一覧 'GET /models'
   * `show`: 個別表示 '/models/:id'
   * `new`: 新規作成フォーム画面 '/models/new'
