@@ -79,4 +79,16 @@ $ bin/rake db:reset
 $ bin/rake db:create db:migrate RAILS_ENV=test
 ```
 
+
+## モデル
+
+### 生成
+
+```
+$ bin/rails generate model Article title:string text:text
+```
+
+  * モデル名は単数形で指定
+  * DBのテーブル名は複数形となる
+
 .
