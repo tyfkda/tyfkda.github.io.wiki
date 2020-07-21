@@ -55,6 +55,8 @@ $ bin/rails s  # bin/rails server
 $ bin/rake db:create:all
 ```
 
+  * 適用した結果のスキーマは `db/schema.rb` に記述されている
+
 ### マイグレーション適用
 ```bash
 $ bin/rake db:migrate
