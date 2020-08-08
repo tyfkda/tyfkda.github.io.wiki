@@ -9,7 +9,7 @@ Welcome to the tyfkda.github.io wiki!
 
 ### Environments, Frameworks
 
-[[Unity]], [[Docker]], [[Vagrant]], [[Ruby on Rails]], [[AppEngine Java]], [[Mockito]]
+[[Unity]], [[Docker]], [[Vagrant]], [[Ruby on Rails]], [[AppEngine Java]]
 
 [[TensorFlow]], [[NumPyメモ]], [[Octave]]
 
