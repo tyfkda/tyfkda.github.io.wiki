@@ -5,7 +5,6 @@
 ## 参考
 
   * [ゲーム開発者のための C++11/C++14](http://www.slideshare.net/Reputeless/c11c14)
-  * [» C++で静的配列の要素数を求めるテンプレート関数 TECHSCORE BLOG](http://www.techscore.com/blog/2013/02/08/how-to-calculate-array-length-in-c-and-cpp/)
 
 ## Tips
 
@@ -17,6 +16,8 @@ constexpr std::size_t array_size(const TYPE (&array)[SIZE]) {
     return SIZE;
 }
 ```
+
+  * [» C++で静的配列の要素数を求めるテンプレート関数 TECHSCORE BLOG](http://www.techscore.com/blog/2013/02/08/how-to-calculate-array-length-in-c-and-cpp/)
 
 ### for
 
