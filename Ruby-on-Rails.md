@@ -100,6 +100,7 @@ $ bin/rails generate model Article title:string text:text
 #### has_secure_password
 
   * `ActiveModel::SecurePassword::ClassMethods` # [has_secure_password](https://api.rubyonrails.org/classes/ActiveModel/SecurePassword/ClassMethods.html#method-i-has_secure_password) 安全なパスワード認証用の機能をモデルに追加する
-    * `password_digest`, `authenticate`
+    * `password_digest` というカラムが必要
+    * `authenticate` メソッドが使えるようになる
 
 .
