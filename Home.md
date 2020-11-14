@@ -15,6 +15,9 @@ Welcome to the tyfkda.github.io wiki!
 
 [[Raspberry Pi]], [[Japanino]], [[X68000]]
 
+[[RISC-V]]
+
+
 ### Tools
 
 [[Xcode]], [[VSCode]]
