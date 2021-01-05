@@ -7,6 +7,8 @@ Welcome to the tyfkda.github.io wiki!
 
 [[C＋＋]], [[C#]], [[Java]], [[JavaScript]], [[Ruby]], [[Rust]], [[TypeScript]]
 
+[[WASM]]
+
 ### Environments, Frameworks
 
 [[Unity]], [[Docker]], [[Vagrant]], [[Ruby on Rails]], [[AppEngine Java]]
