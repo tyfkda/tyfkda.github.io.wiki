@@ -57,5 +57,6 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   * [Deconvolutionの代わりにPixel Shufflerを使う – ご注文は機械学習ですか？](http://musyoku.github.io/2017/03/18/Deconvolution%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%ABPixel-Shuffler%E3%82%92%E4%BD%BF%E3%81%86/)
   * [GANによる超解像がもたらす新しい方向性と「The Perception-Distortion Tradeoff」の話 - Think more, try less](http://keiku.hatenablog.jp/entry/2018/07/22/220158)
   * [Introduction to deep super resolution – Hiroto Honda – Medium](https://medium.com/@hirotoschwert/introduction-to-deep-super-resolution-c052d84ce8cf)
+  * [コンピュータビジョンの最新論文調査 Single Image Super-Resolution 前編 · DeNA Engineers' Blog](https://engineer.dena.com/posts/2019.09/cv-papers-19-single-image-super-resolution-1/)
 
   * [Image Restoration by Solving IVP](https://arxiv.org/abs/2101.08987)
