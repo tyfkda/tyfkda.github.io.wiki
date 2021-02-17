@@ -3,7 +3,7 @@
   * [Deep Learning](https://www.deeplearningbook.org/)/Ian Goodfellow and Yoshua Bengio and Aaron Courville
   * [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html), Richard S. Sutton and Andrew G. Barto
   * [Manning \| Real-World Natural Language Processing](https://www.manning.com/books/real-world-natural-language-processing)
-  * Christopher Bishop at Microsoft Research, ["Pattern Recognition and Machine Learning"]](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
+  * Christopher Bishop at Microsoft Research, ["Pattern Recognition and Machine Learning"](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
   * [Dive into Deep Learning](http://d2l.ai/), Aston Zhang, Zack C Lipton, Mu Li, Alex J Smola
 
 ### CG
