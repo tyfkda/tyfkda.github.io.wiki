@@ -19,6 +19,7 @@ Welcome to the tyfkda.github.io wiki!
 
 [[RISC-V]], [[WASI]]
 
+[[SNES]]
 
 ### Tools
 
