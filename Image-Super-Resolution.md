@@ -60,4 +60,4 @@ Convolutional Neural Network](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2
   * [コンピュータビジョンの最新論文調査 Single Image Super-Resolution 前編 · DeNA Engineers' Blog](https://engineer.dena.com/posts/2019.09/cv-papers-19-single-image-super-resolution-1/)
 
   * [Image Restoration by Solving IVP](https://arxiv.org/abs/2101.08987)
-  * [Google AI Blog: High Fidelity Image Generation Using Diffusion Models](https://ai.googleblog.com/2021/07/high-fidelity-image-generation-using.html?m=1)
+  * [Google AI Blog: High Fidelity Image Generation Using Diffusion Models](https://ai.googleblog.com/2021/07/high-fidelity-image-generation-using.html)
