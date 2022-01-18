@@ -6,6 +6,11 @@
   * Christopher Bishop at Microsoft Research, ["Pattern Recognition and Machine Learning"](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
   * [Dive into Deep Learning](http://d2l.ai/), Aston Zhang, Zack C Lipton, Mu Li, Alex J Smola
 
+#### Game AI
+
+  * [Game AI Pro](https://www.gameaipro.com/)
+
+
 ### CG
 
   * [An Introduction to Ray Tracing](http://www.realtimerendering.com/raytracing/An-Introduction-to-Ray-Tracing-The-Morgan-Kaufmann-Series-in-Computer-Graphics-.pdf)  ([Real-Time Rendering](http://www.realtimerendering.com/blog/an-introduction-to-ray-tracing-is-now-free-for-download/))
