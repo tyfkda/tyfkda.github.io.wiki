@@ -20,12 +20,24 @@ uploaded = files.upload()
 files.download('./model/best.h5')
 ```
 
-#### Google Driveにアクセス
+#### Google Driveをマウントする
 
 ```
 from google.colab import drive
 drive.mount('/content/drive')
 ```
+
+#### Google Driveのファイルをダウンロード
+
+[Google ColabでGoogle driveの公開ファイルを直接ダウンロードする方法 - Qiita](https://qiita.com/jun40vn/items/66fff06abe48e01e23e3)
+
+```py
+import gdown
+gdown.download('https://drive.google.com/uc?id=1vcxH6JOtwh_-FoZ8SNXYlHF9qCi3YoDH', 'food_101.zip', quiet=False)
+! unzip food_101.zip
+```
+
+  * id をURLなどから特定して書き換えること
 
 #### 切断防止
 
