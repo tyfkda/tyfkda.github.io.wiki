@@ -21,6 +21,8 @@ Welcome to the tyfkda.github.io wiki!
 
 [[SNES]]
 
+[[Google Colaboratery]]
+
 ### Tools
 
 [[Xcode]], [[VSCode]]
