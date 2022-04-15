@@ -28,4 +28,10 @@ files.download('./model/best.h5')
 setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000)
 ```
 
+
+### 参考
+
+  * [Google Colaboratoryを便利に使うためのTIPSまとめ - karaage. [からあげ]](https://karaage.hatenadiary.jp/entry/2018/12/17/073000)
+  * [Google Colabの使い勝手を向上させる10の秘訣](https://webbigdata.jp/ai/post-7232)
+
 .
