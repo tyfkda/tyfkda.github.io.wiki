@@ -33,7 +33,8 @@ setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-
 [Input_or_Output.ipynb - Colaboratory](https://colab.research.google.com/github/rajeshkumarkarra/Learn_Python/blob/updates/Input_or_Output.ipynb#scrollTo=P9AmKmQAbtna)
 
 ```py
-text =input('Enter your name')
+string = str(input("enter your name"))
+print(string)
 ```
 
 ### 参考
