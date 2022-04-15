@@ -20,6 +20,13 @@ uploaded = files.upload()
 files.download('./model/best.h5')
 ```
 
+#### Google Driveにアクセス
+
+```
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
 #### 切断防止
 
 [Google Colabの使い勝手を向上させる10の秘訣](https://webbigdata.jp/ai/post-7232)
