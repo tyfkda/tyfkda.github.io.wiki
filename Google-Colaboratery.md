@@ -56,6 +56,32 @@ string = str(input("enter your name"))
 print(string)
 ```
 
+#### SSHで接続できるようにする
+
+[Google ColabでSSH接続する方法(まとめ) - Qiita](https://qiita.com/kujirahand/items/9796023a563c19eaf944)
+
+ローカル準備：
+
+  * cloudflareをインストールする
+
+Colab側：
+
+```py
+!pip install colab_ssh --upgrade
+from colab_ssh import launch_ssh_cloudflared, init_git_cloudflared
+launch_ssh_cloudflared(password="PASSWORD") # パスワードは任意の文字列を指定する
+```
+
+  * セルを実行すると、最初に一回行う設定と、接続先URLが表示される
+    * 最初の設定は、ローカルのSSHのconfigに指定する
+
+ローカルから接続：
+
+```sh
+$ ssh xxxxx-yyyyy-zzzzz.trycloudflare.com
+# 設定したパスワードを入力して接続
+```
+
 ### 参考
 
   * [Google Colaboratoryを便利に使うためのTIPSまとめ - karaage. [からあげ]](https://karaage.hatenadiary.jp/entry/2018/12/17/073000)
