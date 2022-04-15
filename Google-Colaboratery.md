@@ -24,7 +24,7 @@ files.download('./model/best.h5')
 
 ```
 from google.colab import drive
-drive.mount('/content/drive')
+drive.mount('/drive')
 ```
 
 #### Google Driveのファイルをダウンロード
