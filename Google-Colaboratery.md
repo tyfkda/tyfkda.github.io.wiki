@@ -63,6 +63,20 @@ from IPython.display import display
 display(im)
 ```
 
+#### UI要素表示
+
+Jupyter widgetsが使える： [Layout and Styling of Jupyter widgets](https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html)
+
+```py
+import ipywidgets as widgets
+from IPython.display import display
+button = widgets.Button(description="Click Me!")
+output = widgets.Output()
+
+button.on_click(on_button_clicked)
+display(button, button, output)
+```
+
 #### １行テキスト入力
 
 [Input_or_Output.ipynb - Colaboratory](https://colab.research.google.com/github/rajeshkumarkarra/Learn_Python/blob/updates/Input_or_Output.ipynb#scrollTo=P9AmKmQAbtna)
