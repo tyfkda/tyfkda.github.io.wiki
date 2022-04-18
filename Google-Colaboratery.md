@@ -56,7 +56,7 @@ from PIL import Image, ImageDraw
 im = Image.new('RGB', (512, 512))
 draw = ImageDraw.Draw(im)
 draw.rectangle((0, 0, 512, 512), fill=(0, 0, 255))
-draw.ellipse((64,64,192,192), fill=(255,0,0), outline=(0, 0, 0))
+draw.ellipse((64, 64, 192, 192), fill=(255, 0, 0), outline=(0, 0, 0))
 draw.line((500, 12, 12, 500), fill=(0, 255, 0), width=3)
 
 from IPython.display import display
