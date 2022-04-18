@@ -47,6 +47,22 @@ gdown.download('https://drive.google.com/uc?id=1vcxH6JOtwh_-FoZ8SNXYlHF9qCi3YoDH
 setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000)
 ```
 
+#### 画像表示
+
+`IPython.display`
+
+```py
+from PIL import Image, ImageDraw
+im = Image.new('RGB', (512, 512))
+draw = ImageDraw.Draw(im)
+draw.rectangle((0, 0, 512, 512), fill=(0, 0, 255))
+draw.ellipse((64,64,192,192), fill=(255,0,0), outline=(0, 0, 0))
+draw.line((500, 12, 12, 500), fill=(0, 255, 0), width=3)
+
+from IPython.display import display
+display(im)
+```
+
 #### １行テキスト入力
 
 [Input_or_Output.ipynb - Colaboratory](https://colab.research.google.com/github/rajeshkumarkarra/Learn_Python/blob/updates/Input_or_Output.ipynb#scrollTo=P9AmKmQAbtna)
