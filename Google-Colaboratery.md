@@ -56,6 +56,15 @@ string = str(input("enter your name"))
 print(string)
 ```
 
+#### 出力クリア
+
+```py
+from IPython.display import clear_output
+clear_output()
+```
+
+そのセルの出力のみクリアされる。
+
 #### SSHで接続できるようにする
 
 [Google ColabでSSH接続する方法(まとめ) - Qiita](https://qiita.com/kujirahand/items/9796023a563c19eaf944)
