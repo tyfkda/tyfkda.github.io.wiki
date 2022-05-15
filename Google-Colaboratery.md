@@ -27,6 +27,9 @@ from google.colab import drive
 drive.mount('./drive')
 ```
 
+`drive/MyDrive` 以下にGoogleDriveの内容が見えるようになる。
+
+
 #### Google Driveのファイルをダウンロード
 
 [Google ColabでGoogle driveの公開ファイルを直接ダウンロードする方法 - Qiita](https://qiita.com/jun40vn/items/66fff06abe48e01e23e3)
