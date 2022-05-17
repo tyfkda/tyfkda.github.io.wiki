@@ -7,6 +7,7 @@
   * [ゲーム開発者のための C++11/C++14](http://www.slideshare.net/Reputeless/c11c14)
   * [ゲーム開発者のための C++11～C++20, 将来の C++ の展望](https://speakerdeck.com/cpp/cedec2020)
   * [最新のC++(2022) 5分でわかるC++のトレンド - tfcon-2022-cpp](https://speakerdeck.com/cpp/tfcon-2022-cpp)
+  * [おっさんのためのModernC++入門ガイド(草稿) - dec9ue's diary](https://dec9ue.hatenablog.com/entry/2021/03/13/124818)
 
 ## Tips
 
