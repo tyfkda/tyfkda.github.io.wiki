@@ -47,7 +47,7 @@ gdown.download('https://drive.google.com/uc?id=1vcxH6JOtwh_-FoZ8SNXYlHF9qCi3YoDH
 [Google Colabの使い勝手を向上させる10の秘訣](https://webbigdata.jp/ai/post-7232)
 
 ```js
-setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000)
+setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000 * 3)
 ```
 
 #### 画像表示
