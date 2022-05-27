@@ -11,6 +11,8 @@ macOS上で使用。
   * ファイル最後の行が改行していない場合にファイル保存時に挿入する： Cmd-, で設定を開き、 "final" と入力し、 "Files: Insert Final Newlines" にチェックを入れる
   * 括弧の対応色付けを無効に: `"editor.bracketPairColorization.enabled": false`
 
+  * サジェストをEnterキーで確定: `acceptSuggestionOnEnter`
+
 ### ショートカットキー
 
 M: option (on Mac)
