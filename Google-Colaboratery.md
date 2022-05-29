@@ -50,6 +50,15 @@ gdown.download('https://drive.google.com/uc?id=1vcxH6JOtwh_-FoZ8SNXYlHF9qCi3YoDH
 setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000 * 3)
 ```
 
+コンソールを開かずに、ノートブックから呼び出せるように、ノートに記述：
+
+```js
+%%javascript
+if (typeof connectionTimer === 'undefined') {
+  connectionTimer = setInterval(()=>{console.log('interval'); document.querySelector("colab-connect-button").click()}, 60000 * 3)
+}
+```
+
 #### 画像表示
 
 `IPython.display`
