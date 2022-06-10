@@ -29,7 +29,7 @@ const x: {[key: string]: number}
   = {y: 123}
 ```
 
-`Record` を使用するとよいかも： [Record<Keys, Type> \| TypeScript入門『サバイバルTypeScript』](https://typescriptbook.jp/reference/type-reuse/utility-types/record)
+[`Record`](https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type) ユーティリティ型を使用するとよいかも：
 
 ```ts
 const x: Record<string, number>
