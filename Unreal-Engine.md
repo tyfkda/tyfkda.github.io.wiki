@@ -11,6 +11,7 @@
 
 ## C++
 
+  * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/ProgrammingWithCPP/
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/GameplayArchitecture/Classes/
 
   * 作成したActorを継承するクラスはヘッダからgeneratedをインクルードする必要がある。
@@ -40,6 +41,8 @@ class AFooBar : Public ACharacter {
 ```
 
 #### Tickを実装
+
+https://forums.unrealengine.com/t/how-can-i-properly-override-c-tick-event-in-blueprint/298200
 
 `AActor` クラスで定義されている `Tick` メソッドをオーバーライドし、実装する：
 
