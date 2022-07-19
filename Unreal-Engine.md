@@ -11,6 +11,9 @@
 
 ## C++
 
+  * .NET Core 3.1.0 をインストールする：Visual Studio 2019 のコンポーネント追加でチェックする
+  * 他にもなにかインストールする必要があった記憶
+
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/ProgrammingWithCPP/
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/GameplayArchitecture/Classes/
 
