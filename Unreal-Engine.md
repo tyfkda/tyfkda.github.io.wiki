@@ -9,17 +9,20 @@
 #### ショートカットキー
 
 
-### C++
+## C++
 
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/GameplayArchitecture/Classes/
 
   * 作成したActorを継承するクラスはヘッダからgeneratedをインクルードする必要がある。
 
+### こまごま
+
 #### クラスにつけるアトリビュート
 
 ```cpp
 UCLASS(config=Game)
-class ACppTestCharacter : public ACharacter {...}
+class AFooBar: public ACharacter {
+    ...
 ```
 
 #### クラスの頭に配置する
@@ -29,12 +32,38 @@ class ACppTestCharacter : public ACharacter {...}
 #### クラスのメンバにつけるアトリビュート
 
 ```cpp
-class ACppTestCharacter : public ACharacter {
+class AFooBar : Public ACharacter {
     ...
     UPROPERTY(VisibleAnywhere, BlueprintReadOnly, ...)
     class USpringArmComponent* CameraBoom;
     ...
 ```
+
+#### Tickを実装
+
+`AActor` クラスで定義されている `Tick` メソッドをオーバーライドし、実装する：
+
+```cpp
+	virtual void Tick( float DeltaSeconds ) override;
+```
+
+  * メソッド内で親クラスの `Tick` を呼び出してやる。
+
+#### ログ出力
+
+```cpp
+	UE_LOG(LogTemp, Log, TEXT("ACppTestCharacter:ctor"));
+```
+
+  * カテゴリ名： `LogTemp`, ...
+  * Verbosity： `ELogVerbosity::Type`: `Log`, `Warning`, `Error`, `Fatal`, `Verbose`
+
+#### 画面にテスト文字列出力（Blueprintのprint string相当）
+
+```cpp
+	GEngine->AddOnScreenDebugMessage(-1, 0.5f, FColor::Cyan, FString::Printf(TEXT("Tick: %.3f"), DeltaSeconds));
+```
+
 
 
 //
