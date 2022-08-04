@@ -16,6 +16,8 @@
 
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/ProgrammingWithCPP/
   * https://docs.unrealengine.com/4.27/ja/ProgrammingAndScripting/GameplayArchitecture/Classes/
+  * チュートリアル：
+    * https://docs.unrealengine.com/5.0/ja/unreal-engine-cpp-quick-start/
 
   * 作成したActorを継承するクラスはヘッダからgeneratedをインクルードする必要がある。
 
