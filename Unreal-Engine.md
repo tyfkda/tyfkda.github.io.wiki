@@ -86,7 +86,7 @@ void AFooBar::Tick(float DeltaSeconds) {
 #### ログ出力
 
 ```cpp
-    UE_LOG(LogTemp, Log, TEXT("AFooBar"));
+    UE_LOG(LogTemp, Log, TEXT("Hello"));
 ```
 
   * カテゴリ名： `LogTemp`, ...
