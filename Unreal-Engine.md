@@ -98,4 +98,11 @@ void AFooBar::Tick(float DeltaSeconds) {
     GEngine->AddOnScreenDebugMessage(-1, 0.5f, FColor::Cyan, FString::Printf(TEXT("Tick: %.3f"), DeltaSeconds));
 ```
 
+#### クラスの削除
+
+  * コンテンツブラウザからは削除できない
+  * VisualStudioなどから削除（ファイル自体も）
+  * UnrealEngineを再起動
+    * 残ってたらクリーン、リビルドが必要…
+
 //
