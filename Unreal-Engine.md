@@ -33,15 +33,22 @@
 
 #### クラスにつけるアトリビュート
 
+`UCLASS`
+
 ```cpp
 UCLASS(config=Game)
 class AFooBar: public ACharacter {
     ...
 ```
 
-#### クラスの頭に配置する
+#### お約束
 
-`GENERATED_BODY()`
+`GENERATED_BODY()` をクラス定義の頭に配置する：
+
+```cpp
+class AFooBar: public ACharacter {
+    GENERATED_BODY();
+```
 
 #### クラスのメンバにつけるアトリビュート
 
