@@ -69,6 +69,11 @@ void AFooBar::Tick(float DeltaSeconds) {
     ...
 ```
 
+関係しそうなこと：
+  * [`PrimaryActorTick`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/Engine/FTickFunction/).[`bCanEverTick`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/Engine/FTickFunction/bCanEverTick/)` = true;`
+  * `PrimaryActorTick`.[`bStartWithTickEnabled`](https://docs.unrealengine.com/latest/INT/API/Runtime/Core/HAL/uint8/)` = true;`
+  * `AActor::`[`SetActorTickEnabled`](https://docs.unrealengine.com/latest/INT/API/Runtime/Engine/GameFramework/AActor/SetActorTickEnabled/)`(true)`
+
 #### ログ出力
 
 ```cpp
