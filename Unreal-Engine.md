@@ -58,15 +58,21 @@ https://forums.unrealengine.com/t/how-can-i-properly-override-c-tick-event-in-bl
 `AActor` クラスで定義されている `Tick` メソッドをオーバーライドし、実装する：
 
 ```cpp
-	virtual void Tick( float DeltaSeconds ) override;
+    virtual void Tick(float DeltaSeconds) override;
 ```
 
-  * メソッド内で親クラスの `Tick` を呼び出してやる。
+メソッド内で親クラスの `Tick` を呼び出してやる。
+
+```cpp
+void AFooBar::Tick(float DeltaSeconds) {
+    Super::Tick(DeltaSeconds);
+    ...
+```
 
 #### ログ出力
 
 ```cpp
-	UE_LOG(LogTemp, Log, TEXT("ACppTestCharacter:ctor"));
+    UE_LOG(LogTemp, Log, TEXT("AFooBar"));
 ```
 
   * カテゴリ名： `LogTemp`, ...
@@ -75,9 +81,7 @@ https://forums.unrealengine.com/t/how-can-i-properly-override-c-tick-event-in-bl
 #### 画面にテスト文字列出力（Blueprintのprint string相当）
 
 ```cpp
-	GEngine->AddOnScreenDebugMessage(-1, 0.5f, FColor::Cyan, FString::Printf(TEXT("Tick: %.3f"), DeltaSeconds));
+    GEngine->AddOnScreenDebugMessage(-1, 0.5f, FColor::Cyan, FString::Printf(TEXT("Tick: %.3f"), DeltaSeconds));
 ```
-
-
 
 //
