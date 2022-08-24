@@ -106,4 +106,8 @@ void AFooBar::Tick(float DeltaSeconds) {
   * UnrealEngineを再起動
     * 残ってたらクリーン、リビルドが必要…
 
+#### アクターのスポーン（生成）
+
+  * [UE5/UE4 C++でアクター（Actor）をスポーン（Spawn）する（LoadSynchronous、FSoftObjectPath、SpawnActor）](http://kagring.blog.fc2.com/blog-entry-672.html)
+
 //
