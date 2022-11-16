@@ -28,7 +28,7 @@ Links:
 
 ### Algorithms, mathematics
 
-[[強化学習]], [[Generative Adversarial Networks]], [[Image Super Resolution]]
+[[Reinforcement Learning]], [[Generative Adversarial Networks]], [[Image Super Resolution]]
 
 [[Computer Vision]], [[Position Based Dynamics]]
 
