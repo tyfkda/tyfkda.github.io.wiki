@@ -93,6 +93,15 @@ void AFooBar::Tick(float DeltaSeconds) {
   * カテゴリ名： `LogTemp`, ...
   * Verbosity： `ELogVerbosity::Type`: `Log`, `Warning`, `Error`, `Fatal`, `Verbose`
 
+##### FStringからTCHAR*への変換
+
+デリファレンス(`*`)する：
+
+```cpp
+    FString s = ...;
+    UE_LOG(LogTemp, Log, TEXT("Hello: %s"), *s);
+```
+
 #### 画面にテスト文字列出力（Blueprintのprint string相当）
 
 ```cpp
@@ -109,5 +118,19 @@ void AFooBar::Tick(float DeltaSeconds) {
 #### アクターのスポーン（生成）
 
   * [UE5/UE4 C++でアクター（Actor）をスポーン（Spawn）する（LoadSynchronous、FSoftObjectPath、SpawnActor）](http://kagring.blog.fc2.com/blog-entry-672.html)
+
+#### 新規作成したGameModeBaseを使用しようとするとエラー
+
+```
+unreal c++ LogSpawn: Warning: Login failed: Failed to spawn player controller, GameSession is null
+```
+
+`InitGame` の頭で親クラスのメソッドを呼び出す必要がある：
+
+```cpp
+void AMyGameModeBase::InitGame(const FString& MapName, const FString& Options, FString& ErrorMessage) {
+    AGameModeBase::InitGame(MapName, Options, ErrorMessage);  // <= これを追加する
+    ....
+``
 
 //
