@@ -131,6 +131,6 @@ unreal c++ LogSpawn: Warning: Login failed: Failed to spawn player controller, G
 void AMyGameModeBase::InitGame(const FString& MapName, const FString& Options, FString& ErrorMessage) {
     AGameModeBase::InitGame(MapName, Options, ErrorMessage);  // <= これを追加する
     ....
-``
+```
 
 //
