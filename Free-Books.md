@@ -1,3 +1,7 @@
+### Programming
+
+  * [Game Programming Patterns](https://gameprogrammingpatterns.com/)
+
 ### Machine Learning
 
   * [Deep Learning](https://www.deeplearningbook.org/)/Ian Goodfellow and Yoshua Bengio and Aaron Courville
