@@ -1,6 +1,6 @@
 ## 自分のメモ
 
-  * [C++でのクラスの前方参照とunique_ptr](https://tyfkda.github.io/blog/2017/06/15/unique_ptr-forward-decl.html)
+  * ブログ [C＋＋ - Kludge Factory](https://tyfkda.github.io/tags/cplusplus/)
 
 ## 参考
 
