@@ -2,7 +2,7 @@ Links:
 
 ### Computer languages
 
-[[C＋＋]], [[C#]], [[Java]], [[JavaScript]], [[Ruby]], [[Rust]], [[TypeScript]]
+[[C＋＋]], [[C#]], [[Java]], [[JavaScript]], [[Python]], [[Ruby]], [[Rust]], [[TypeScript]]
 
 [[WASM]]
 
