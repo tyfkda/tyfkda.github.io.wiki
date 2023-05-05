@@ -5,12 +5,12 @@ Compiler optimization
   * live range
   * interfere graph
   * coalesce
-  * O(n^2)
+  * $O(n^2)$
 
 ### Linear Scan
 
   * [Linear Scan Register Allocation](https://www2.seas.gwu.edu/~hchoi/teaching/cs160d/linearscan.pdf), MASSIMILIANO POLETTO and VIVEK SARKAR
-  * O(n)
+  * $O(n)$
   * live intervals
 
 ```rb
