@@ -2,6 +2,7 @@ Just In Time Compiler
 
 ### Link
 
+  * [RubyKaigiでJITコンパイラの書き方について発表した - k0kubun's blog](https://k0kubun.hatenablog.com/entry/2023/05/18/171546)
   * [JITコンパイルでの冒険　パート1：インタプリタ \| コンピュータサイエンス \| POSTD](http://postd.cc/adventures-in-jit-compilation-part-1-an-interpreter/), [パート2：x64 JIT](http://postd.cc/adventures-in-jit-compilation-part-2-an-x64-jit/)
   * [How to JIT - an introduction - Eli Bendersky's website](https://eli.thegreenplace.net/2013/11/05/how-to-jit-an-introduction)
   * [Getting started with libjit - part 1 - Eli Bendersky's website](https://eli.thegreenplace.net/2013/10/17/getting-started-with-libjit-part-1)
